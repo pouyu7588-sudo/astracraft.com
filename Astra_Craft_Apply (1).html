@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra Craft | تقديم الانضمام</title>
+<style>
+:root{--bg:#090812;--panel:#151225;--panel2:#1d1831;--purple:#9b5cff;--purple2:#6e36c9;--text:#f7f2ff;--muted:#b9aecb;--line:#34284c;--good:#54d69a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#38205f 0,transparent 42%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:24px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff12}
+.brand{font-weight:900;letter-spacing:2px;font-size:22px}.brand span{color:#b78aff}
+nav a{color:var(--muted);text-decoration:none;margin-right:20px;font-size:14px}
+main{width:min(1050px,92%);margin:48px auto}.hero{text-align:center;padding:36px 15px 30px}
+.logo{width:86px;height:86px;margin:auto auto 18px;border-radius:25px;background:linear-gradient(145deg,#b77cff,#5522a5);display:grid;place-items:center;font-size:38px;font-weight:900;box-shadow:0 12px 45px #8b4cff55}
+h1{font-size:clamp(32px,6vw,54px);margin:0 0 12px;letter-spacing:2px}.hero p{color:var(--muted);line-height:1.9;margin:0 auto;max-width:620px}
+.pill{display:inline-block;margin-top:18px;padding:8px 15px;border:1px solid #8e5be5;border-radius:99px;color:#d7baff;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.card{background:linear-gradient(160deg,#1b1630,#100e1b);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 18px 55px #0005}
+.card h2{margin:0 0 20px;font-size:21px}.field{margin:14px 0}.field label{display:block;margin-bottom:8px;color:#ded2f2;font-size:14px}
+input,select,textarea{width:100%;padding:13px 14px;background:#0d0b16;color:white;border:1px solid #44345f;border-radius:11px;outline:none;font:inherit}
+input:focus,select:focus,textarea:focus{border-color:#a66cff;box-shadow:0 0 0 3px #9b5cff22}
+textarea{min-height:95px;resize:vertical}
+button{border:0;border-radius:12px;padding:14px 20px;background:linear-gradient(100deg,#a66aff,#7135ce);color:white;font-weight:800;font-size:15px;cursor:pointer;width:100%;margin-top:10px}
+button:hover{filter:brightness(1.1)}.secondary{background:#29203d;border:1px solid #493765}
+.features{display:grid;gap:13px}.feature{padding:14px;border-radius:12px;background:#ffffff08;border:1px solid #ffffff0c;color:#ded4ee;line-height:1.7}.feature b{color:#c79cff}
+.note{font-size:12px;color:#a99bbd;line-height:1.8;margin-top:12px}
+.status{display:none;margin-top:14px;padding:12px;border-radius:10px;background:#123326;color:#9df0c5;text-align:center}
+#admin{display:none;margin-top:24px}.application{border:1px solid var(--line);background:#100e1b;padding:16px;border-radius:12px;margin:12px 0;line-height:1.8}.application small{color:var(--muted)}
+footer{text-align:center;color:#8e829f;padding:35px 10px;font-size:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding:18px 4%}nav a{margin-right:10px}main{margin:25px auto}}
+</style>
+</head>
+<body>
+<header><div class="brand">✦ ASTRA <span>CRAFT</span></div><nav><a href="#apply">التقديم</a><a href="#about">عن السيرفر</a><a href="#adminLogin">الإدارة</a></nav></header>
+<main>
+<section class="hero">
+ <div class="logo">A</div>
+ <h1>ASTRA <span style="color:#b78aff">CRAFT</span></h1>
+ <p>عالمك الجديد يبدأ من هنا! قدّم طلبك للانضمام إلى مجتمع Astra Craft لماين كرافت، وانتظر مراجعة الإدارة.</p>
+ <div class="pill">✦ Minecraft Community ✦</div>
+</section>
+<div class="grid">
+<section class="card" id="apply">
+ <h2>📝 طلب الانضمام</h2>
+ <form id="applyForm">
+  <div class="field"><label for="player">اسمك</label><input id="player" maxlength="32" required placeholder="اكتب اسمك"></div>
+  <div class="field"><label for="mc">اسم اللاعب في Minecraft</label><input id="mc" maxlength="32" required placeholder="Minecraft Username"></div>
+  <div class="field"><label for="discord">اسم حسابك في ديسكورد</label><input id="discord" maxlength="50" required placeholder="مثال: username أو username#0000"></div>
+  <div class="field"><label for="edition">إصدار اللعبة</label><select id="edition" required><option value="">اختر الإصدار</option><option>Bedrock</option><option>Java</option><option>Bedrock و Java</option></select></div>
+  <div class="field"><label for="age">عمرك</label><input id="age" type="number" min="7" max="99" required placeholder="اكتب عمرك"></div>
+  <div class="field"><label for="reason">ليش تريد تنضم إلى Astra Craft؟</label><textarea id="reason" maxlength="500" required placeholder="اكتب سبب تقديمك..."></textarea></div>
+  <button type="submit">إرسال طلب الانضمام</button>
+  <div class="status" id="success">تم حفظ طلبك بهذا الجهاز بنجاح! انتظر مراجعة الإدارة.</div>
+  <p class="note">ملاحظة: هذه نسخة تجريبية تحفظ الطلبات محلياً في نفس المتصفح. حتى تصل الطلبات للإدارة من أجهزة اللاعبين، يجب ربط الموقع بقاعدة بيانات أو خادم.</p>
+ </form>
+</section>
+<section class="card" id="about">
+ <h2>🌌 عن Astra Craft</h2>
+ <div class="features">
+  <div class="feature"><b>✦ مجتمع اللاعبين</b><br>انضم إلى مجتمع يجمع محبي Minecraft.</div>
+  <div class="feature"><b>✦ نظام تقديم</b><br>قدّم معلوماتك وانتظر قرار الإدارة.</div>
+  <div class="feature"><b>✦ مراجعة الطلبات</b><br>الإدارة تراجع الطلبات وتحدد قبولها أو رفضها.</div>
+  <div class="feature"><b>✦ قوانين المجتمع</b><br>احترم اللاعبين والإدارة، وابتعد عن التخريب والغش والإساءة.</div>
+ </div>
+ <p class="note">أضف عنوان IP والبورت وروابط مجتمعك هنا بعد تجهيز بيانات السيرفر النهائية.</p>
+</section>
+</div>
+<section class="card" id="adminLogin" style="margin-top:20px">
+ <h2>🔐 دخول الإدارة</h2>
+ <div class="field"><label for="adminPass">كلمة مرور لوحة الإدارة</label><input id="adminPass" type="password" placeholder="كلمة المرور"></div>
+ <button class="secondary" id="loginBtn" type="button">فتح الطلبات</button>
+ <div id="admin" ><h2>طلبات اللاعبين</h2><div id="applications"></div><button class="secondary" id="logoutBtn" type="button">تسجيل الخروج</button></div>
+ <p class="note">لوحة الإدارة في هذه النسخة تجريبية وليست محمية بخادم آمن.</p>
+</section>
+</main>
+<footer>© 2026 ASTRA CRAFT — Minecraft Community</footer>
+<script>
+const KEY='astra_craft_applications_v1';
+const ADMIN_PASSWORD='AstraAdmin2026';
+const form=document.getElementById('applyForm');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const item={name:player.value.trim(),mc:mc.value.trim(),discord:discord.value.trim(),edition:edition.value,age:age.value,reason:reason.value.trim(),date:new Date().toLocaleString('ar-IQ'),status:'قيد المراجعة'};
+ const list=JSON.parse(localStorage.getItem(KEY)||'[]');list.unshift(item);localStorage.setItem(KEY,JSON.stringify(list));
+ form.reset();document.getElementById('success').style.display='block';
+});
+function render(){
+ const list=JSON.parse(localStorage.getItem(KEY)||'[]');const root=document.getElementById('applications');
+ if(!list.length){root.innerHTML='<p class="note">لا توجد طلبات محفوظة على هذا الجهاز حالياً.</p>';return;}
+ root.innerHTML='';
+ list.forEach((a,i)=>{
+  const el=document.createElement('div');el.className='application';
+  const title=document.createElement('b');title.textContent=a.name+' — '+a.mc;
+  const discordLine=document.createElement('div');discordLine.textContent='ديسكورد: '+(a.discord||'غير مضاف');
+  const details=document.createElement('div');details.textContent=`الإصدار: ${a.edition} | العمر: ${a.age} | ${a.date}`;
+  const reason=document.createElement('p');reason.textContent='السبب: '+a.reason;
+  const status=document.createElement('small');status.textContent='الحالة: '+a.status;
+  const actions=document.createElement('div');actions.style.display='flex';actions.style.gap='8px';
+  ['مقبول','مرفوض'].forEach(s=>{const b=document.createElement('button');b.textContent=s;b.className='secondary';b.onclick=()=>{const arr=JSON.parse(localStorage.getItem(KEY)||'[]');arr[i].status=s;localStorage.setItem(KEY,JSON.stringify(arr));render();};actions.appendChild(b);});
+  el.append(title,discordLine,details,reason,status,actions);root.appendChild(el);
+ });
+}
+document.getElementById('loginBtn').onclick=()=>{
+ if(document.getElementById('adminPass').value!==ADMIN_PASSWORD){alert('كلمة المرور غير صحيحة');return;}
+ document.getElementById('admin').style.display='block';render();
+};
+document.getElementById('logoutBtn').onclick=()=>{document.getElementById('admin').style.display='none';document.getElementById('adminPass').value='';};
+</script>
+</body></html>
